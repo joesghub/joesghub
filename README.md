@@ -1,13 +1,21 @@
-## Hey there, I'm Joe 👋
+# Hello, I'm Joe 👋🏾
 
-I’m a systems-focused engineer with experience spanning software, infrastructure, and applied AI.  
-I build reliable systems, automate workflows, and document real-world problems with clarity and intent.
+**I’m a systems-focused engineer with experience spanning software, infrastructure, and applied AI.**  
 
-My work sits at the intersection of **engineering, operations, and intelligent systems**, shaped by experience across technology, finance, and the arts.
+**I build reliable systems, automate workflows, and document real-world problems with clarity and intent.**
 
-![Joe's GitHub stats](https://github-readme-stats.vercel.app/api?username=joesghub&show_icons=true&theme=transparent&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joesghub&layout=compact&theme=transparent&hide_border=true)
+**My work sits at the intersection of **engineering, operations, and intelligent systems**, shaped by experience across technology, finance, and the arts.**
 
+<table>
+  <tr>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joesghub&theme=transparent" />
+    </td>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joesghub&theme=transparent" />
+    </td>
+  </tr>
+</table>
 
 ## 👨🏻‍💻 About Me
 
@@ -59,7 +67,6 @@ Jenkins · GitHub Actions · Terraform · Docker · Prometheus · CI/CD Pipeline
 
 **Infrastructure / Systems**  
 AWS (EC2, S3, IAM fundamentals) · Linux · Cloudflare (failover & availability concepts)
-
 
 
 ## 📂 Featured Projects
