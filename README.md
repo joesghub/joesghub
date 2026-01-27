@@ -1,8 +1,12 @@
 ## Hey there, I'm Joe 👋
 
-I’m a DevOps- and systems-focused engineer with a background spanning technology, finance, and the arts.  
-I build and support reliable systems, automate workflows, and document real-world problems clearly and honestly.
+I’m a systems-focused engineer with experience spanning software, infrastructure, and applied AI.  
+I build reliable systems, automate workflows, and document real-world problems with clarity and intent.
 
+My work sits at the intersection of **engineering, operations, and intelligent systems**, shaped by experience across technology, finance, and the arts.
+
+![Joe's GitHub stats](https://github-readme-stats.vercel.app/api?username=joesghub&show_icons=true&theme=transparent&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joesghub&layout=compact&theme=transparent&hide_border=true)
 
 
 ## 👨🏻‍💻 About Me
@@ -16,6 +20,8 @@ I build and support reliable systems, automate workflows, and document real-worl
 
 
 ## 🚀 What I'm Working On
+
+I’m interested in roles that sit close to real systems — from technical support engineering and platform work to applied AI and automation.
 
 **Active Projects:**
 - **Python Daily Practice App** - A Kivy mobile app with FastAPI backend providing daily coding challenges 
