@@ -29,7 +29,7 @@
 
 ## 🚀 What I'm Working On
 
-I’m interested in roles that sit close to real systems — from technical support engineering and platform work to applied AI and automation.
+I’m interested in roles that sit close to real systems, from technical support engineering and platform work to applied AI and automation.
 
 **Active Projects:**
 - **Python Daily Practice App** - A Kivy mobile app with FastAPI backend providing daily coding challenges 
