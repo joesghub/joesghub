@@ -1,46 +1,95 @@
-<h2> Hey there! I'm Joe.</h2>
+## Hey there, I'm Joe 👋
 
-<h3> 👨🏻‍💻  About Me </h3>
+I’m a DevOps- and systems-focused engineer with a background spanning technology, finance, and the arts.  
+I build and support reliable systems, automate workflows, and document real-world problems clearly and honestly.
 
-🤔 What do you like to do
-- Learn, Cook
 
-🎓 What's your educational background
-- Technology, Finance, Arts
 
-💼 What are you planning on doing for work
-- DevOps Engineeer
+## 👨🏻‍💻 About Me
 
-🌱 Currently working on
-- Learing JavaScript 
+- 🔧 Focused on **DevOps, automation, and systems reliability**
+- 🧠 Strong in **structured troubleshooting and incident resolution**
+- 🧩 Experienced across **support, infrastructure, and workflow platforms**
+- 🎨 Background in the arts, bringing clarity, adaptability, and communication to technical work
+- 📍 Los Angeles, CA
 
-<h3> 🛠  Tech Stack</h3>
 
-💻 Languages:
+
+## 🚀 What I'm Working On
+
+**Active Projects:**
+- **Python Daily Practice App** - A Kivy mobile app with FastAPI backend providing daily coding challenges 
+  focused on data cleaning, incident diagnosis, and automation workflows. Learning full-stack development 
+  with JWT authentication, PostgreSQL, and Railway deployment.
+
+- **MediTrack** - Browser-based medication tracking application demonstrating Notifications API, Web Audio API, 
+  and localStorage persistence with vanilla JavaScript.
+
+**Learning Areas:**
+- Full-stack mobile app development (Kivy, FastAPI, PostgreSQL, Railway)
+- Real DevOps automation with Terraform, CI/CD pipelines, and monitoring tools
+- Advanced Python backend architecture and RESTful API design
+- Frontend browser APIs and vanilla JavaScript patterns
+- Agentic workflows and system orchestration frameworks
+
+
+
+## 🛠 Tech Stack
+
+**Languages**  
 Python · JavaScript (ES6) · Bash · HTML · CSS
 
-🌐 Frontend / Web:
-React · ServiceNow Platform (UI Policies, Client Scripts) · TailwindCSS
+**Frontend / Platforms**  
+React · ServiceNow Platform (UI Policies, Client Scripts, Flow Designer) · TailwindCSS
 
-🛢 Databases:
-PostgreSQL · SQLite (for dev/test)
+**Backend / Frameworks**  
+Django · Node.js · Express (working familiarity)
 
-⚙️ Backend / Frameworks:
-Django · Node.js · Express (light familiarity)
+**Databases**  
+PostgreSQL · SQLite (dev/test)
 
-🔧 DevOps / Tooling:
+**DevOps / Tooling**  
 Jenkins · GitHub Actions · Terraform · Docker · Prometheus · CI/CD Pipelines
 
-🖥 Infrastructure / Platforms:
-AWS (EC2, S3, IAM basics) · Linux · Cloudflare (concepts like server failover)
+**Infrastructure / Systems**  
+AWS (EC2, S3, IAM fundamentals) · Linux · Cloudflare (failover & availability concepts)
 
 
-<br/>
 
-<h3> 🤝🏻  Connect with Me </h3>
+## 📂 Featured Projects
 
-<p align="center">
-<a href="https://www.kuralabs.org/"&gt;&lt;img alt="Website" src="https://img.shields.io/badge/Website-www.kuralabs.org-orange?style=flat-square&logo=google-chrome"></a>
-<a href="https://www.linkedin.com/in/joeslnkdin/"&gt;&lt;img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Joe%20Reynolds-orange?style=flat-square&logo=linkedin"></a>
-<a href="joekuralabs@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-joekuralabs@gmail.com-orange?style=flat-square&logo=gmail"></a>
-</p>
+### 🔍 AI Image Detection & ML Systems
+**AI Image Detection App**  
+End-to-end machine learning pipeline and supporting cloud infrastructure for classifying AI-generated images. Covers model evaluation, system design, and deployment considerations.
+
+**RealEyez (Team VerifEyez)**  
+Winning team project from Kura Labs Cohort 5 (2024). A production-oriented ML system designed to detect whether an image is real or AI-generated, with emphasis on reliability, evaluation metrics, and real-world usage constraints.
+
+
+
+### 🤖 Agentic Systems & Enterprise Automation
+**Building the PepsiCo Agentic Landscape**  
+Reference architecture for an enterprise-scale agentic system using ServiceNow AI Agent Studio, n8n, and MCP to automate logistics incident resolution. Presented at ServiceNow World Forum NYC.
+
+**Agentic Logistics Incident Response (PepsiCo)**  
+Automated supply chain incident processing system that analyzes financial impact from truck breakdowns, determines optimal remediation paths, and coordinates execution through external systems.
+
+
+
+### ⚙️ Cloud Infrastructure & Incident Response
+**EC2 Remediation System (Netflix)**  
+Semi-automated incident response system built as a ServiceNow Admin and Junior Developer to help DevOps engineers remediate failing AWS EC2 instances, improving response time and protecting streaming reliability.
+
+
+
+### 📊 Research & Systems Thinking
+**Measuring AGI Performance**  
+A technical overview of the ARC Prize’s Artificial General Intelligence benchmark, including scoring mechanics and evaluation methodology, written to clarify complex research concepts.
+
+
+
+## 🤝🏾 Connect With Me
+
+- 🌐 [Kura Labs](https://www.kuralabs.org/)
+- 💼 [LinkedIn – Joe Reynolds](https://www.linkedin.com/in/joeslnkdin/)
+- ✉️ [joekuralabs@gmail.com](mailto:joekuralabs@gmail.com)
