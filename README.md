@@ -31,13 +31,28 @@
 
 I’m interested in roles that sit close to real systems, from technical support engineering and platform work to applied AI and automation.
 
-**Active Projects:**
-- **Python Daily Practice App** - A Kivy mobile app with FastAPI backend providing daily coding challenges 
-  focused on data cleaning, incident diagnosis, and automation workflows. Learning full-stack development 
-  with JWT authentication, PostgreSQL, and Railway deployment.
+# Zapier Agents
+This section outlines the custom AI agents developed to automate institutional workflows, data reporting, and operational oversight. These agents leverage integrations between **Salesforce**, **Notion**, **Microsoft Outlook**, and **Zapier Tables** to streamline complex processes.
 
-- **MediTrack** - Browser-based medication tracking application demonstrating Notifications API, Web Audio API, 
-  and localStorage persistence with vanilla JavaScript.
+
+## Academic Operations & Enrollment
+- **Course Registration Triage & Monitoring**: A suite of high-frequency agents that process course section registrations. They categorize requests by modality (Online vs. Hybrid), calculate credit thresholds, and flag compliance issues (e.g., missing anchor courses or high course loads) for staff review.
+- **Registration Eligibility Engine**: Automates the identification of students eligible for early registration by parsing enrollment status, degree programs, and cumulative credits.
+- **Applicant Pipeline Tracker**: Monitors the student application lifecycle, identifying outstanding checklist items, missing documentation, and stale follow-up tasks to ensure a smooth onboarding experience.
+
+
+## Support & Service Management
+- **Case Management & Oversight**: Automated reporting agents that monitor internal service cases (IT and Student Services). They provide daily metrics on total caseload, active vs. pending status, and owner breakdowns, while highlighting high-impact blockers and overdue tasks.
+
+
+## Administrative & Financial Reporting
+- **Accounts Payable Auditor**: Generates daily summaries of outstanding payables, prioritizing records by age and approval status to ensure timely financial processing.
+- **Absence & Availability Reporter**: Synchronizes with team databases to provide daily updates on ongoing and upcoming staff absences, facilitating better resource planning.
+
+
+## Automation Governance & Productivity
+- **Automation Architect & Sprint Coach**: A dual-mode agent designed to manage the automation development lifecycle. It triages new requests into a round-robin schedule and provides technical memory logs for iterative build sessions.
+- **Dynamic Task Management**: A manual-trigger agent that deconstructs high-level daily goals into actionable, tracked tasks stored within a centralized database.
 
 **Learning Areas:**
 - Full-stack mobile app development (Kivy, FastAPI, PostgreSQL, Railway)
