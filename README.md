@@ -1,123 +1,121 @@
-# Hello, I'm Joe 👋🏾
+# Joe Reynolds
 
-**I’m a systems-focused engineer with experience spanning software, infrastructure, and applied AI.**  
+**Transforming business processes into intelligent, reliable solutions.**
 
-**I build reliable systems, automate workflows, and document real-world problems with clarity and intent.**
+I'm an Automation Specialist and customer-facing technical engineer focused on
+platform integrations, applied AI, and dependable workflows.
 
-**My work sits at the intersection of **engineering, operations, and intelligent systems**, shaped by experience across technology, finance, and the arts.**
+`ServiceNow CSA`  ·  `Studying for CAD`  ·  `Los Angeles, CA`
+
+[**LinkedIn**](https://www.linkedin.com/in/joeslnkdin/)  ·  [**joseph.leo.reynolds@gmail.com**](mailto:joseph.leo.reynolds@gmail.com)
+
+---
+
+## 🚀 Current Builds
+
+### RoleScope
+
+A closed-RAG career-coaching application grounded in U.S. Department of Labor
+O*NET data. It retrieves relevant career records, cites its sources, and refuses
+questions the dataset cannot support.
+
+**Stack:** React · Supabase Edge Functions · PostgreSQL · OpenRouter
+
+[Live demo](https://rolescope-neon.vercel.app) · [Code](https://github.com/joesghub/rolescope-Career-Coaching-Chatbot)
+
+### Patiencents
+
+An ADHD-friendly budgeting application that turns recurring income and expenses
+into a daily Today's Budget, an automatic Patience Pot, and projected Buy Days.
+It uses authenticated data persistence and PostgreSQL row-level security to keep
+each user's financial information isolated.
+
+**Stack:** React Native · Expo · TypeScript · Supabase · PostgreSQL · RLS
+
+[Live demo](https://patiencents.vercel.app) · [Code](https://github.com/joesghub/patiencents)
+
+---
+
+## 🔧 Professional Automation Experience
+
+In a recent professional role, I partnered with six business functions to identify
+operational needs and built 10+ AI agents and 10+ workflow automations using
+Salesforce Flow, SOQL, Zapier, REST APIs, and webhooks. The systems supported
+enrollment, service management, financial reporting, and internal operations,
+saving an estimated 30 to 60 staff hours each week.
+
+**Platforms:** Salesforce · Zapier · Notion · Microsoft 365
+
+**Workflow areas:**
+
+- Academic Operations and Enrollment
+- Service and Case Management
+- Financial and Administrative Reporting
+- Automation Governance and Productivity
+
+[View the complete professional automation agent catalog](case-studies/professional-automation-agent-catalog.md)
+
+---
+
+## 🏢 ServiceNow and Enterprise AI
+
+- **PepsiCo Logistics Incident Response (enterprise scenario).** Built an
+  enterprise AI workflow using ServiceNow AI Agent Studio, n8n, MCP, AWS Bedrock,
+  and REST APIs to analyze simulated truck breakdowns, evaluate financial impact,
+  and coordinate remediation. The demonstration reduced the modeled response
+  process from 45 minutes to several minutes.
+- **Netflix EC2 Remediation (case study).** Designed a semi-automated ServiceNow
+  incident-response workflow for diagnosing and remediating failing AWS EC2
+  instances, with the goal of shortening response time and supporting streaming
+  reliability.
+- **ServiceNow World Forum NYC.** Presented a live enterprise AI demonstration
+  during a panel about solutions built with ServiceNow Now Assist and AI Agent
+  Studio.
+
+---
+
+## 🧰 Technical Capabilities
+
+- **Process and Workflow:** process discovery, requirements gathering, requirements translation, workflow design, documentation
+- **Automation and Integrations:** Salesforce Flow, SOQL, Zapier, REST APIs, webhooks, Microsoft 365
+- **Applied AI:** AI agents, RAG, MCP, OpenRouter, AWS Bedrock, AI output evaluation
+- **Platforms:** ServiceNow, Salesforce, n8n, Supabase, Notion
+- **Customer and Technical Support:** structured troubleshooting, incident triage, user training, technical documentation
+- **Application and Data:** TypeScript, React, React Native, Expo, Python, PostgreSQL, row-level security
+- **Cloud and Operations:** AWS, Docker, GitHub Actions, Terraform, Linux
+
+---
+
+## 📦 Earlier Work
+
+<details>
+<summary><strong>View project archive</strong></summary>
+
+<br/>
+
+- [**RealEyez (Team VerifEyez)**](https://github.com/Team-VerifEyez/RealEyez), 2024. Winning team project from Kura Labs Cohort 5. Built an end-to-end machine-learning system for detecting AI-generated images, supported by cloud infrastructure, CI/CD, monitoring, security scanning, and model evaluation.
+- **AWS GameDay: Agentic Investigation System, 2026.** Built and documented an agentic investigation workflow using Amazon Bedrock AgentCore, Strands Agents, MCP, Cognito, Lambda, and DynamoDB during an AWS Builders Los Angeles GameDay. [Code and architecture](https://github.com/joesghub/aws-gameday-oct-26)
+- **AURA, 2025.** Built a ServiceNow employee-wellness application using AI agents, weighted risk scoring, automated assessment actions, and human escalation based on risk thresholds.
+
+</details>
+
+---
+
+## 📊 GitHub Activity
 
 <table>
   <tr>
     <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joesghub&theme=transparent" />
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joesghub&theme=transparent"
+        alt="Joe Reynolds GitHub profile details"
+      />
     </td>
     <td>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joesghub&theme=transparent" />
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joesghub&theme=transparent"
+        alt="Joe Reynolds repositories by language"
+      />
     </td>
   </tr>
 </table>
-
-## 👨🏻‍💻 About Me
-
-- 🔧 Focused on **DevOps, automation, and systems reliability**
-- 🧠 Strong in **structured troubleshooting and incident resolution**
-- 🧩 Experienced across **support, infrastructure, and workflow platforms**
-- 🎨 Background in the arts, bringing clarity, adaptability, and communication to technical work
-- 📍 Los Angeles, CA
-
-
-
-## 🚀 What I'm Working On
-
-I’m interested in roles that sit close to real systems, from technical support engineering and platform work to applied AI and automation.
-
-# Zapier Agents
-This section outlines the custom AI agents developed to automate institutional workflows, data reporting, and operational oversight. These agents leverage integrations between **Salesforce**, **Notion**, **Microsoft Outlook**, and **Zapier Tables** to streamline complex processes.
-
-
-## Academic Operations & Enrollment
-- **Course Registration Triage & Monitoring**: A suite of high-frequency agents that process course section registrations. They categorize requests by modality (Online vs. Hybrid), calculate credit thresholds, and flag compliance issues (e.g., missing anchor courses or high course loads) for staff review.
-- **Registration Eligibility Engine**: Automates the identification of students eligible for early registration by parsing enrollment status, degree programs, and cumulative credits.
-- **Applicant Pipeline Tracker**: Monitors the student application lifecycle, identifying outstanding checklist items, missing documentation, and stale follow-up tasks to ensure a smooth onboarding experience.
-
-
-## Support & Service Management
-- **Case Management & Oversight**: Automated reporting agents that monitor internal service cases (IT and Student Services). They provide daily metrics on total caseload, active vs. pending status, and owner breakdowns, while highlighting high-impact blockers and overdue tasks.
-
-
-## Administrative & Financial Reporting
-- **Accounts Payable Auditor**: Generates daily summaries of outstanding payables, prioritizing records by age and approval status to ensure timely financial processing.
-- **Absence & Availability Reporter**: Synchronizes with team databases to provide daily updates on ongoing and upcoming staff absences, facilitating better resource planning.
-
-
-## Automation Governance & Productivity
-- **Automation Architect & Sprint Coach**: A dual-mode agent designed to manage the automation development lifecycle. It triages new requests into a round-robin schedule and provides technical memory logs for iterative build sessions.
-- **Dynamic Task Management**: A manual-trigger agent that deconstructs high-level daily goals into actionable, tracked tasks stored within a centralized database.
-
-**Learning Areas:**
-- Full-stack mobile app development (Kivy, FastAPI, PostgreSQL, Railway)
-- Real DevOps automation with Terraform, CI/CD pipelines, and monitoring tools
-- Advanced Python backend architecture and RESTful API design
-- Frontend browser APIs and vanilla JavaScript patterns
-- Agentic workflows and system orchestration frameworks
-
-
-
-## 🛠 Tech Stack
-
-**Languages**  
-Python · JavaScript (ES6) · Bash · HTML · CSS
-
-**Frontend / Platforms**  
-React · ServiceNow Platform (UI Policies, Client Scripts, Flow Designer) · TailwindCSS
-
-**Backend / Frameworks**  
-Django · Node.js · Express (working familiarity)
-
-**Databases**  
-PostgreSQL · SQLite (dev/test)
-
-**DevOps / Tooling**  
-Jenkins · GitHub Actions · Terraform · Docker · Prometheus · CI/CD Pipelines
-
-**Infrastructure / Systems**  
-AWS (EC2, S3, IAM fundamentals) · Linux · Cloudflare (failover & availability concepts)
-
-
-## 📂 Featured Projects
-
-### 🔍 AI Image Detection & ML Systems
-**AI Image Detection App**  
-End-to-end machine learning pipeline and supporting cloud infrastructure for classifying AI-generated images. Covers model evaluation, system design, and deployment considerations.
-
-**RealEyez (Team VerifEyez)**  
-Winning team project from Kura Labs Cohort 5 (2024). A production-oriented ML system designed to detect whether an image is real or AI-generated, with emphasis on reliability, evaluation metrics, and real-world usage constraints.
-
-
-
-### 🤖 Agentic Systems & Enterprise Automation
-**Building the PepsiCo Agentic Landscape**  
-Reference architecture for an enterprise-scale agentic system using ServiceNow AI Agent Studio, n8n, and MCP to automate logistics incident resolution. Presented at ServiceNow World Forum NYC.
-
-**Agentic Logistics Incident Response (PepsiCo)**  
-Automated supply chain incident processing system that analyzes financial impact from truck breakdowns, determines optimal remediation paths, and coordinates execution through external systems.
-
-
-
-### ⚙️ Cloud Infrastructure & Incident Response
-**EC2 Remediation System (Netflix)**  
-Semi-automated incident response system built as a ServiceNow Admin and Junior Developer to help DevOps engineers remediate failing AWS EC2 instances, improving response time and protecting streaming reliability.
-
-
-
-### 📊 Research & Systems Thinking
-**Measuring AGI Performance**  
-A technical overview of the ARC Prize’s Artificial General Intelligence benchmark, including scoring mechanics and evaluation methodology, written to clarify complex research concepts.
-
-
-
-## 🤝🏾 Connect With Me
-
-- 🌐 [Kura Labs](https://www.kuralabs.org/)
-- 💼 [LinkedIn – Joe Reynolds](https://www.linkedin.com/in/joeslnkdin/)
-- ✉️ [joekuralabs@gmail.com](mailto:joekuralabs@gmail.com)
