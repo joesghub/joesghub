@@ -16,7 +16,7 @@ platform integrations, applied AI, and dependable workflows.
 ### RoleScope
 
 <p align="center">
-  <a href="https://rolescope-neon.vercel.app">
+  <a href="https://rolescope-careers.vercel.app">
     <img
       src="./assets/profile/rolescope-preview.png?v=3"
       alt="RoleScope career-coaching application showing an O*NET-grounded response"
@@ -29,7 +29,7 @@ A closed-RAG career-coaching application grounded in U.S. Department of Labor O*
 
 **Stack:** React · Supabase Edge Functions · PostgreSQL · OpenRouter
 
-[Live demo](https://rolescope-neon.vercel.app) · [Code](https://github.com/joesghub/rolescope-Career-Coaching-Chatbot)
+[Live demo](https://rolescope-careers.vercel.app) · [Code](https://github.com/joesghub/rolescope-Career-Coaching-Chatbot)
 
 ---
 
