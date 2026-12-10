@@ -13,41 +13,43 @@ platform integrations, applied AI, and dependable workflows.
 
 ## 🚀 Current Builds
 
+### RoleScope
+
 <p align="center">
   <a href="https://rolescope-neon.vercel.app">
     <img
       src="./assets/profile/rolescope-preview.png"
       alt="RoleScope career-coaching application showing an O*NET-grounded response"
-      width="49%"
-    />
-  </a>
-  <a href="https://patiencents.vercel.app">
-    <img
-      src="./assets/profile/patiencents-preview.png"
-      alt="Patiencents budgeting application showing the daily budget experience"
-      width="49%"
+      width="80%"
     />
   </a>
 </p>
 
-### RoleScope
-
-A closed-RAG career-coaching application grounded in U.S. Department of Labor
-O*NET data. It retrieves relevant career records, cites its sources, and refuses
-questions the dataset cannot support.
+A closed-RAG career-coaching application grounded in U.S. Department of Labor O*NET data. It retrieves relevant career records, cites its sources, and refuses questions the dataset cannot support.
 
 **Stack:** React · Supabase Edge Functions · PostgreSQL · OpenRouter
 
 [Live demo](https://rolescope-neon.vercel.app) · [Code](https://github.com/joesghub/rolescope-Career-Coaching-Chatbot)
 
+---
+
 ### Patiencents
 
-An ADHD-friendly budgeting application that turns recurring income and expenses
-into a daily Today's Budget, an automatic Patience Pot, and projected Buy Days.
-It uses authenticated data persistence and PostgreSQL row-level security to keep
-each user's financial information isolated.
+<p align="center">
+  <a href="https://patiencents.vercel.app">
+    <img
+      src="./assets/profile/patiencents-preview.png"
+      alt="Patiencents budgeting application showing the daily budget experience"
+      width="80%"
+    />
+  </a>
+</p>
+
+An ADHD-friendly budgeting application that turns recurring income and expenses into a daily Today's Budget, an automatic Patience Pot, and projected Buy Days. It uses authenticated data persistence and PostgreSQL row-level security to keep each user's financial information isolated.
 
 **Stack:** React Native · Expo · TypeScript · Supabase · PostgreSQL · RLS
+
+[Live demo](https://patiencents.vercel.app) · [Code](https://github.com/joesghub/patiencents)
 
 [Live demo](https://patiencents.vercel.app) · [Code](https://github.com/joesghub/patiencents)
 
