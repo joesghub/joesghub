@@ -18,7 +18,7 @@ platform integrations, applied AI, and dependable workflows.
 <p align="center">
   <a href="https://rolescope-neon.vercel.app">
     <img
-      src="./assets/profile/rolescope-preview.png"
+      src="./assets/profile/rolescope-preview.png?v=2"
       alt="RoleScope career-coaching application showing an O*NET-grounded response"
       width="80%"
     />
