@@ -51,8 +51,6 @@ An ADHD-friendly budgeting application that turns recurring income and expenses 
 
 [Live demo](https://patiencents.vercel.app) · [Code](https://github.com/joesghub/patiencents)
 
-[Live demo](https://patiencents.vercel.app) · [Code](https://github.com/joesghub/patiencents)
-
 ---
 
 ## 🔧 Professional Automation Experience
