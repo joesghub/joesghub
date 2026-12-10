@@ -13,6 +13,23 @@ platform integrations, applied AI, and dependable workflows.
 
 ## 🚀 Current Builds
 
+<p align="center">
+  <a href="https://rolescope-neon.vercel.app">
+    <img
+      src="./assets/profile/rolescope-preview.png"
+      alt="RoleScope career-coaching application showing an O*NET-grounded response"
+      width="49%"
+    />
+  </a>
+  <a href="https://patiencents.vercel.app">
+    <img
+      src="./assets/profile/patiencents-preview.png"
+      alt="Patiencents budgeting application showing the daily budget experience"
+      width="49%"
+    />
+  </a>
+</p>
+
 ### RoleScope
 
 A closed-RAG career-coaching application grounded in U.S. Department of Labor
@@ -59,18 +76,32 @@ saving an estimated 30 to 60 staff hours each week.
 
 ## 🏢 ServiceNow and Enterprise AI
 
-- **PepsiCo Logistics Incident Response (enterprise scenario).** Built an
+- **[PepsiCo Logistics Incident Response (enterprise scenario)](https://github.com/joesghub/agentic-logistics-incident-response).** Built an
   enterprise AI workflow using ServiceNow AI Agent Studio, n8n, MCP, AWS Bedrock,
   and REST APIs to analyze simulated truck breakdowns, evaluate financial impact,
   and coordinate remediation. The demonstration reduced the modeled response
   process from 45 minutes to several minutes.
-- **Netflix EC2 Remediation (case study).** Designed a semi-automated ServiceNow
+- **[Netflix EC2 Remediation (case study)](https://github.com/joesghub/ec2-remediation-system).** Designed a semi-automated ServiceNow
   incident-response workflow for diagnosing and remediating failing AWS EC2
   instances, with the goal of shortening response time and supporting streaming
   reliability.
-- **ServiceNow World Forum NYC.** Presented a live enterprise AI demonstration
+- **[ServiceNow World Forum NYC](https://github.com/joesghub/building_pepsico_agentic_landscape).** Presented a live enterprise AI demonstration
   during a panel about solutions built with ServiceNow Now Assist and AI Agent
   Studio.
+
+<p align="center">
+  <a href="https://github.com/joesghub/building_pepsico_agentic_landscape">
+    <img
+      src="./assets/profile/servicenow-world-forum-panel.jpeg"
+      alt="Joe Reynolds, seated at far right, participating in an enterprise AI panel at ServiceNow World Forum NYC"
+      width="90%"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <em>Joe Reynolds, far right, participating in a panel on enterprise AI solutions at ServiceNow World Forum NYC.</em>
+</p>
 
 ---
 
